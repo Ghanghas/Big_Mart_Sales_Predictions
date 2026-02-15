@@ -1,0 +1,34 @@
+{
+  "sklearn": "1.8.0",
+  "data_summary": {
+    "train_samples": 8523,
+    "test_samples": 5681,
+    "num_features": 5,
+    "cat_features": 7
+  },
+  "saved_models": {
+    "rf": true,
+    "lgb": true,
+    "xgb": true
+  },
+  "rf_cv_rmse": 1169.6351,
+  "lgb_cv_rmse": 1150.9314,
+  "lgb_best_params": {
+    "learning_rate": 0.023999698964084628,
+    "min_child_samples": 64,
+    "n_estimators": 370,
+    "num_leaves": 70,
+    "subsample": 0.6912309956335814
+  },
+  "xgb_cv_rmse": 1126.7645,
+  "xgb_best_params": {
+    "colsample_bytree": 0.9569868963110251,
+    "learning_rate": 0.010233629752304298,
+    "max_depth": 6,
+    "n_estimators": 376,
+    "subsample": 0.8087407548138583
+  },
+  "submission_rf_final.csv": true,
+  "submission_lgb_tuned.csv": true,
+  "submission_xgb_tuned.csv": true
+}
